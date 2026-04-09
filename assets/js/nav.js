@@ -71,7 +71,7 @@
         <span class="nav-topbar-sep"></span>\
         <span class="nav-topbar-item">' + CLOCK_SVG + ' Lun-Ven 09h-18h, Sam 09h-14h</span>\
         <span class="nav-topbar-sep"></span>\
-        <span class="nav-topbar-item">' + PIN_SVG + ' Casablanca, Casablanca</span>\
+        <span class="nav-topbar-item">' + PIN_SVG + ' Tanger, Tanger</span>\
       </div>\
       <div class="nav-topbar-right">\
         <div class="nav-topbar-social">\
@@ -153,7 +153,7 @@
         </div>\
         <div class="nav-drawer-info-item">\
           ' + PIN_SVG + '\
-          <span>Casablanca, Casablanca</span>\
+          <span>Tanger, Tanger</span>\
         </div>\
       </div>\
       <div class="nav-drawer-social">\

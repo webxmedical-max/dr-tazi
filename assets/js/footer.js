@@ -15,7 +15,7 @@
               <span class="footer-logo-text">LOGO</span>\
             </a>\
             <p class="footer-tagline">L\u2019expertise dentaire, pr\u00e8s de chez vous.</p>\
-            <p class="footer-desc">Cabinet dentaire \u00e0 Casablanca, Casablanca. Implants, facettes, orthodontie, Hollywood Smile et soins complets par Dr Tazi Bouchra, chirurgien-dentiste form\u00e9e \u00e0 la FMDC.</p>\
+            <p class="footer-desc">Cabinet dentaire \u00e0 Tanger, Tanger. Implants, facettes, orthodontie, Hollywood Smile et soins complets par Dr Tazi Bouchra, chirurgien-dentiste form\u00e9e \u00e0 la FMDC.</p>\
           </div>\
           <nav class="footer-col" aria-label="Nos soins">\
             <h3 class="footer-col-title">Soins</h3>\
@@ -42,7 +42,7 @@
           <div class="footer-col footer-contact">\
             <h3 class="footer-col-title">Contact</h3>\
             <address class="footer-address">\
-              <p><span class="footer-contact-label">Adresse</span>Romandie 2, tour 2, Appartement 2 Rez de chaussée, Biranzaran<br>Casablanca, Casablanca</p>\
+              <p><span class="footer-contact-label">Adresse</span>Romandie 2, tour 2, Appartement 2 Rez de chaussée, Biranzaran<br>Tanger, Tanger</p>\
               <p><span class="footer-contact-label">T\u00e9l\u00e9phone</span><a href="tel:+212522399899">05 22 39 98 99</a></p>\
               <p><span class="footer-contact-label">Email</span><a href="mailto:contact@webxmed.ma">contact@webxmed.ma</a></p>\
               <p><span class="footer-contact-label">Horaires</span>Lun&ndash;Ven : 09h00 &ndash; 18h00<br>Sam : 09h00 &ndash; 14h00</p>\
